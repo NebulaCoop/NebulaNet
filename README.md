@@ -4,6 +4,10 @@ Online services for Nebula co-op. NebulaNet lets friends join a room by a short 
 way sm64coopdx's CoopNet does. The world still runs on the host's PC and play goes straight between the players:
 NebulaNet only introduces them.
 
+> [!NOTE]
+> **AI-generated code.** NebulaNet was written by an AI coding agent (Anthropic's Claude), directed, reviewed and
+> tested by its maintainers. See [AI disclosure](#ai-disclosure).
+
 ## How a join works
 
 1. The host's game asks a STUN server (`stun.cloudflare.com`) which public address its game socket has, and opens a
@@ -147,3 +151,16 @@ That address is Nebula's default; its `coop_nebulanet` setting points a game at 
 ## Coming next
 
 - Discord Join button carrying the room code (on Nebula's side).
+
+## AI disclosure
+
+NebulaNet is AI-generated, and we'd rather you know that up front.
+
+- **The Worker, its protocol, tests and this documentation** were written by an AI coding agent, Anthropic's Claude.
+  Commits it wrote name Claude as their author or co-author; one security fix came from GitHub's Copilot Autofix.
+- **People** decide what gets made, review the changes and test them with the game before they're merged.
+- **The design** follows sm64coopdx's [CoopNet](https://github.com/coop-deluxe/coopnet); none of its code is used.
+
+AI-written code can have mistakes a person would not make. If you find one, please
+[open an issue](https://github.com/NebulaCoop/NebulaNet/issues). Security problems go through
+[private reporting](https://github.com/NebulaCoop/NebulaNet/security/advisories/new) instead.
